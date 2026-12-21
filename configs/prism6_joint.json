@@ -1,0 +1,7 @@
+{"_comment": "PRISM v6 joint run (11-09): the baselines' setting, 5 training domains, one LoRA, 15 tasks x G 8 x 5 iterations = 600 trajectories per domain and arm (BUDGET in scripts/prism6_joint.py). AW emulators 15000-15033, OSWorld VMs 18000-18011, Crafter 16000-15, Baba 16050-65, VWA shopping pool servers 17900-07 (pool index 0-7).",
+ "domains": {"androidworld": {"envs": 34, "base_port": 15000, "n_tasks": 15},
+             "osworld": {"envs": 12, "base_port": 18000, "n_tasks": 15},
+             "crafter": {"envs": 16, "base_port": 16000, "n_tasks": 15},
+             "babaisai": {"envs": 16, "base_port": 16050, "n_tasks": 15},
+             "vwa_shopping": {"envs": 8, "base_port": 0, "n_tasks": 15}},
+ "group": 8}

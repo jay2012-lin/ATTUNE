@@ -1,0 +1,45 @@
+{
+ "_comment": "Heavy lane (trained baselines after the joint R2Flow run): same task stream as configs/r2flow_joint.json (steps/vq_every/seed), heavy env partition. SkillRL demos by the 27B on the author server :8001 (same Qwen3.8-27B weights; executor requests turn thinking off).",
+ "domains": {
+  "androidworld": {
+   "envs": 12,
+   "base_port": 15000,
+   "queries": 1
+  },
+  "osworld": {
+   "envs": 6,
+   "base_port": 18000,
+   "queries": 1
+  },
+  "vwa_shopping": {
+   "envs": 6,
+   "base_port": 0,
+   "queries": 1
+  },
+  "crafter": {
+   "envs": 8,
+   "base_port": 16000,
+   "queries": 1
+  },
+  "babaisai": {
+   "envs": 8,
+   "base_port": 16050,
+   "queries": 1
+  }
+ },
+ "rollouts": 8,
+ "steps": 75,
+ "vq_every": 10,
+ "vq_queries_per_domain": 2,
+ "min_phase_steps": 10,
+ "max_phase_steps": 15,
+ "seed": 0,
+ "max_abs_offset": 300.0,
+ "max_loss": 50000.0,
+ "skillrl": {
+  "demo_url": "http://localhost:8001/v1",
+  "demo_model": "qwen3.8-27b-author",
+  "steps": 60
+ },
+ "_steps_note": "10-21: stopped at step 60/70 (deadline 10-23 15:30; step 61 update OOMed 3x on a shared GPU), user-approved; frozen from the s0..s60 val snapshots"
+}

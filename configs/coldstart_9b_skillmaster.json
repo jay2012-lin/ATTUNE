@@ -1,0 +1,43 @@
+{
+ "_comment": "Fourth lane (SkillMaster from 10-21, to finish all baselines by 10-23 afternoon): own env partition (AW 15028-33, OSWorld 18012-14, VWA pool 11-12, crafter 16140+, baba 16150+).",
+ "domains": {
+  "androidworld": {
+   "envs": 6,
+   "base_port": 15028,
+   "queries": 1
+  },
+  "osworld": {
+   "envs": 3,
+   "base_port": 18012,
+   "queries": 1
+  },
+  "vwa_shopping": {
+   "envs": 2,
+   "base_port": 11,
+   "queries": 1
+  },
+  "crafter": {
+   "envs": 8,
+   "base_port": 16140,
+   "queries": 1
+  },
+  "babaisai": {
+   "envs": 8,
+   "base_port": 16150,
+   "queries": 1
+  }
+ },
+ "rollouts": 8,
+ "steps": 75,
+ "vq_every": 10,
+ "vq_queries_per_domain": 2,
+ "min_phase_steps": 10,
+ "max_phase_steps": 15,
+ "seed": 0,
+ "max_abs_offset": 300.0,
+ "max_loss": 50000.0,
+ "skillrl": {
+  "demo_url": "http://localhost:8001/v1",
+  "demo_model": "qwen3.8-27b-author"
+ }
+}

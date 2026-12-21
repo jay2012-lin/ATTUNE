@@ -1,0 +1,8 @@
+balrog==0.1.0
+crafter==1.8.3
+minihack==0.1.6
+gymnasium==1.4.0
+numpy==2.2.6
+openai==3.31.0
+requests==2.34.2
+pillow==12.3.0

@@ -1,0 +1,42 @@
+{
+ "_comment": "Joint R2Flow run, batch 1 budget = 3000 training trajectories (user decision 2026-10-16): 5 domains x 1 task x 8 rollouts per step x 75 steps. Phase cap 15 steps -> ~4 library evolutions. base_port: AW/games = first server port; web = index of the first pool server; osworld = first server port.",
+ "domains": {
+  "androidworld": {
+   "envs": 12,
+   "base_port": 15000,
+   "queries": 1
+  },
+  "osworld": {
+   "envs": 6,
+   "base_port": 18000,
+   "queries": 1
+  },
+  "vwa_shopping": {
+   "envs": 6,
+   "base_port": 0,
+   "queries": 1
+  },
+  "crafter": {
+   "envs": 8,
+   "base_port": 16000,
+   "queries": 1
+  },
+  "babaisai": {
+   "envs": 8,
+   "base_port": 16050,
+   "queries": 1
+  }
+ },
+ "rollouts": 8,
+ "steps": 75,
+ "vq_every": 10,
+ "vq_queries_per_domain": 2,
+ "min_phase_steps": 10,
+ "max_phase_steps": 15,
+ "seed": 0,
+ "max_abs_offset": 300.0,
+ "max_loss": 50000.0,
+ "phi_ext": true,
+ "cooldown_phases": 1,
+ "_env_partition": "heavy lane (joint R2Flow / trained baselines); light lane = configs/lane_light.json. AW 12/8, OSWorld 6/2, VWA pool 6/2, crafter 8/8, baba 8/8."
+}

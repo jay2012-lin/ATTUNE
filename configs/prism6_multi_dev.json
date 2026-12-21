@@ -1,0 +1,5 @@
+{"_comment": "PRISM v6 multi-domain dev (non-AndroidWorld domains while the AW emulators run P2c / final): OSWorld VMs 18000-18011, Crafter 16000-15, Baba 16050-65; LoRA server :8005",
+ "domains": {"osworld": {"envs": 12, "base_port": 18000, "n_tasks": 24},
+             "crafter": {"envs": 16, "base_port": 16000, "n_tasks": 12},
+             "babaisai": {"envs": 16, "base_port": 16050, "n_tasks": 24}},
+ "group": 8}
